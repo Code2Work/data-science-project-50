@@ -1,5 +1,6 @@
 pytest
 requests
+watchdog
 # Gerçek embed + LLM ile çalıştırmak için (puanlama için gerekli DEĞİL):
 # sentence-transformers
 # openai

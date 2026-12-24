@@ -23,7 +23,7 @@ class TestRunnerHandler(FileSystemEventHandler):
             if current_hash and current_hash != previous_hash:
                 file_hashes[event.src_path] = current_hash
                 print(f'\n🌀 Real change detected in {event.src_path}, running tests...\n')
-                subprocess.run([sys.executable, '-m', 'pytest', 'tests/test_question.py', '-v'])
+                subprocess.run([sys.executable, 'tests/test_question.py'])
 
 if __name__ == "__main__":
     path = "."
